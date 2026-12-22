@@ -9,7 +9,7 @@ scanf("%d  ",&sub[i]);
 }
 max=sub[0];
 min=sub[0];
-for(i-0;i<=4;i++)
+for(i=0;i<=4;i++)
 {
 if(sub[i]>sub[i+1])
 min=sub[i+1];
